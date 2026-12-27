@@ -165,5 +165,5 @@
 
 <br/><br/>
 
-<a href="https://www.linkedin.com/in/rajesh-dinda/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-161B22?style=flat-square&logo=linkedin&logoColor=58A6FF&labelColor=0D1117" height="28" alt="Connect on LinkedIn"/></a>&nbsp;&nbsp;<a href="mailto:rajeshdinda9434@gmail.com"><img src="..." alt="Send Email"/></a>
+<a href="https://www.linkedin.com/in/rajesh-dinda/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-161B22?style=flat-square&logo=linkedin&logoColor=58A6FF&labelColor=0D1117" height="28" alt="Connect on LinkedIn"/></a>&nbsp;&nbsp;<a href="https://mail.google.com/mail/?view=cm&fs=1&to=rajeshdinda9434@gmail.com"><img src="https://img.shields.io/badge/Send_an_Email-161B22?style=flat-square&logo=gmail&logoColor=EA4335&labelColor=0D1117" height="28" alt="Send Email"/>
 </div>
