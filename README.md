@@ -16,11 +16,9 @@
 <a href="https://www.linkedin.com/in/rajesh-dinda/"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=flat-square&logo=linkedin&logoColor=0A66C2&labelColor=161B22" height="28" alt="LinkedIn"/></a>&nbsp;&nbsp;<a href="mailto:rajeshdinda9434@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=flat-square&logo=gmail&logoColor=EA4335&labelColor=161B22" height="28" alt="Email"/></a>&nbsp;&nbsp;<a href="https://portfolio-two-tau-69.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=flat-square&logo=vercel&logoColor=58A6FF&labelColor=161B22" height="28" alt="Portfolio"/></a>&nbsp;&nbsp;<a href="https://portfolio-two-tau-69.vercel.app/assets/Rajesh_Dinda_resume.pdf"><img src="https://img.shields.io/badge/LeetCode-0D1117?style=flat-square&logo=leetcode&logoColor=FFA116&labelColor=161B22" height="28" alt="LeetCode"/></a>
 
 <br/><br/>
-
 <!-- 4-CARD KPI PROOF STRIP -->
 </div>
 <br/>
-
 <!-- ENGINEERING PIPELINE VISUAL -->
 <div align="center">
   <img src="./assets/pipeline.svg" width="100%" alt="Engineering pipeline: First Principles to Cloud MLOps"/>
