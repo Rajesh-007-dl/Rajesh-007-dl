@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="104" viewBox="0 0 900 104" role="img" aria-label="How I build production AI">
+  <defs>
+    <linearGradient id="rail" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#58a6ff"/>
+      <stop offset="33%" stop-color="#a371f7"/>
+      <stop offset="66%" stop-color="#3fb950"/>
+      <stop offset="100%" stop-color="#d29922"/>
+    </linearGradient>
+    <style>
+      .step { font: 700 10px "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 1px; }
+      .title { font: 700 13.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif; fill: #f0f6fc; }
+      .desc { font: 400 11px -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif; fill: #8b949e; }
+      @keyframes dashMove {
+        from { stroke-dashoffset: 24; }
+        to { stroke-dashoffset: 0; }
+      }
+      .railAnim { stroke-dasharray: 6 6; animation: dashMove 1.8s linear infinite; }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="899" height="103" rx="14" fill="#0d1117" stroke="#21262d" stroke-width="1"/>
+
+  <!-- Connecting rail -->
+  <line x1="115" y1="30" x2="785" y2="30" stroke="#21262d" stroke-width="2"/>
+  <line x1="115" y1="30" x2="785" y2="30" stroke="url(#rail)" stroke-width="2" class="railAnim"/>
+
+  <!-- Stage 01 -->
+  <g transform="translate(30, 0)">
+    <circle cx="85" cy="30" r="11" fill="#0d1117" stroke="#58a6ff" stroke-width="2"/>
+    <text x="85" y="34" text-anchor="middle" class="step" fill="#58a6ff">01</text>
+    <text x="85" y="61" text-anchor="middle" class="title">First Principles</text>
+    <text x="85" y="80" text-anchor="middle" class="desc">Autograd · Transformers · Math</text>
+  </g>
+
+  <!-- Stage 02 -->
+  <g transform="translate(252, 0)">
+    <circle cx="85" cy="30" r="11" fill="#0d1117" stroke="#a371f7" stroke-width="2"/>
+    <text x="85" y="34" text-anchor="middle" class="step" fill="#a371f7">02</text>
+    <text x="85" y="61" text-anchor="middle" class="title">Constrained Opt</text>
+    <text x="85" y="80" text-anchor="middle" class="desc">INT8 ONNX · QLoRA · Low RAM</text>
+  </g>
+
+  <!-- Stage 03 -->
+  <g transform="translate(474, 0)">
+    <circle cx="85" cy="30" r="11" fill="#0d1117" stroke="#3fb950" stroke-width="2"/>
+    <text x="85" y="34" text-anchor="middle" class="step" fill="#3fb950">03</text>
+    <text x="85" y="61" text-anchor="middle" class="title">Verify &amp; Guard</text>
+    <text x="85" y="80" text-anchor="middle" class="desc">Red-Teaming · DeepEval · E2E</text>
+  </g>
+
+  <!-- Stage 04 -->
+  <g transform="translate(696, 0)">
+    <circle cx="85" cy="30" r="11" fill="#0d1117" stroke="#d29922" stroke-width="2"/>
+    <text x="85" y="34" text-anchor="middle" class="step" fill="#d29922">04</text>
+    <text x="85" y="61" text-anchor="middle" class="title">Ship to Cloud</text>
+    <text x="85" y="80" text-anchor="middle" class="desc">Docker · CI/CD · AWS Fargate</text>
+  </g>
+</svg>

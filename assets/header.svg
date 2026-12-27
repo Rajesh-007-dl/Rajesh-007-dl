@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="250" viewBox="0 0 900 250" role="img" aria-label="Rajesh Dinda - AI/ML Engineer">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06090f"/>
+      <stop offset="55%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#0b1526"/>
+    </linearGradient>
+    <radialGradient id="glowBlue" cx="78%" cy="42%" r="48%">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#1f6feb" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowViolet" cx="18%" cy="85%" r="45%">
+      <stop offset="0%" stop-color="#8957e5" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#58a6ff"/>
+      <stop offset="55%" stop-color="#a371f7"/>
+      <stop offset="100%" stop-color="#3fb950"/>
+    </linearGradient>
+    <linearGradient id="edgeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.5"/>
+      <stop offset="50%" stop-color="#30363d" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#3fb950" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="lineGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#a371f7" stop-opacity="0.25"/>
+    </linearGradient>
+    <pattern id="dots" x="0" y="0" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#30363d" opacity="0.55"/>
+    </pattern>
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="898" height="248" rx="16"/>
+    </clipPath>
+    <style>
+      .name { font: 800 44px -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif; fill: #f0f6fc; letter-spacing: -1px; }
+      .role { font: 500 15.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif; fill: #9fb1c8; letter-spacing: 0.2px; }
+      .mono { font: 500 11.5px "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #7d8590; letter-spacing: 0.8px; }
+      .pill { font: 600 10.5px "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #3fb950; letter-spacing: 1px; }
+      .nodeLbl { font: 600 9.5px "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #8b949e; letter-spacing: 0.6px; }
+      @keyframes pulse {
+        0%, 100% { opacity: 1; r: 3.5; }
+        50% { opacity: 0.4; r: 5.5; }
+      }
+      @keyframes nodeGlow {
+        0%, 100% { opacity: 0.9; }
+        50% { opacity: 0.35; }
+      }
+      @keyframes flow {
+        0% { stroke-dashoffset: 36; }
+        100% { stroke-dashoffset: 0; }
+      }
+      .pulse-dot { animation: pulse 2.4s ease-in-out infinite; }
+      .ng1 { animation: nodeGlow 3.2s ease-in-out infinite; }
+      .ng2 { animation: nodeGlow 3.2s ease-in-out 1.0s infinite; }
+      .ng3 { animation: nodeGlow 3.2s ease-in-out 2.0s infinite; }
+      .flow-line { stroke-dasharray: 4 5; animation: flow 2.8s linear infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Background -->
+    <rect width="900" height="250" fill="url(#bgGrad)"/>
+    <rect width="900" height="250" fill="url(#dots)"/>
+    <rect width="900" height="250" fill="url(#glowBlue)"/>
+    <rect width="900" height="250" fill="url(#glowViolet)"/>
+
+    <!-- Right-side subtle agent / neural graph topology -->
+    <g transform="translate(560, 18)">
+      <!-- Subtle orbital rings -->
+      <circle cx="170" cy="108" r="105" fill="none" stroke="#1f2937" stroke-width="1" stroke-dasharray="3 6"/>
+      <circle cx="170" cy="108" r="64" fill="none" stroke="#21262d" stroke-width="1"/>
+
+      <!-- Static edges -->
+      <g stroke="#30363d" stroke-width="1.2">
+        <line x1="65" y1="62" x2="170" y2="108"/>
+        <line x1="115" y1="168" x2="170" y2="108"/>
+        <line x1="170" y1="108" x2="262" y2="52"/>
+        <line x1="170" y1="108" x2="282" y2="132"/>
+        <line x1="170" y1="108" x2="210" y2="188"/>
+        <line x1="65" y1="62" x2="164" y2="30"/>
+        <line x1="164" y1="30" x2="262" y2="52"/>
+        <line x1="262" y1="52" x2="282" y2="132"/>
+        <line x1="282" y1="132" x2="210" y2="188"/>
+        <line x1="115" y1="168" x2="210" y2="188"/>
+      </g>
+
+      <!-- Animated signal edges -->
+      <g stroke="url(#lineGlow)" stroke-width="1.5" fill="none" class="flow-line">
+        <line x1="65" y1="62" x2="170" y2="108"/>
+        <line x1="170" y1="108" x2="262" y2="52"/>
+        <line x1="170" y1="108" x2="282" y2="132"/>
+        <line x1="115" y1="168" x2="170" y2="108"/>
+      </g>
+
+      <!-- Outer nodes -->
+      <g class="ng1">
+        <circle cx="65" cy="62" r="9" fill="#58a6ff" opacity="0.14"/>
+        <circle cx="65" cy="62" r="4.5" fill="#58a6ff"/>
+        <text x="65" y="47" text-anchor="middle" class="nodeLbl">AGENTS</text>
+      </g>
+      <g class="ng2">
+        <circle cx="164" cy="30" r="8" fill="#a371f7" opacity="0.16"/>
+        <circle cx="164" cy="30" r="4" fill="#a371f7"/>
+        <text x="164" y="16" text-anchor="middle" class="nodeLbl">GRAPH</text>
+      </g>
+      <g class="ng3">
+        <circle cx="262" cy="52" r="9" fill="#3fb950" opacity="0.15"/>
+        <circle cx="262" cy="52" r="4.5" fill="#3fb950"/>
+        <text x="262" y="37" text-anchor="middle" class="nodeLbl">ONNX</text>
+      </g>
+      <g class="ng1">
+        <circle cx="282" cy="132" r="9" fill="#58a6ff" opacity="0.15"/>
+        <circle cx="282" cy="132" r="4.5" fill="#58a6ff"/>
+        <text x="282" y="153" text-anchor="middle" class="nodeLbl">MLOPS</text>
+      </g>
+      <g class="ng2">
+        <circle cx="210" cy="188" r="8" fill="#d29922" opacity="0.16"/>
+        <circle cx="210" cy="188" r="4" fill="#d29922"/>
+        <text x="210" y="207" text-anchor="middle" class="nodeLbl">QLORA</text>
+      </g>
+      <g class="ng3">
+        <circle cx="115" cy="168" r="8" fill="#a371f7" opacity="0.16"/>
+        <circle cx="115" cy="168" r="4" fill="#a371f7"/>
+        <text x="115" y="187" text-anchor="middle" class="nodeLbl">PINN</text>
+      </g>
+
+      <!-- Center hub node -->
+      <circle cx="170" cy="108" r="22" fill="#0d1117" stroke="#58a6ff" stroke-width="1.5" stroke-opacity="0.7"/>
+      <circle cx="170" cy="108" r="14" fill="#161b22" stroke="#a371f7" stroke-width="1" stroke-opacity="0.45"/>
+      <text x="170" y="112" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#f0f6fc">AI</text>
+    </g>
+
+    <!-- Status pill -->
+    <rect x="46" y="34" width="322" height="26" rx="13" fill="#0f2419" stroke="#238636" stroke-width="1"/>
+    <circle cx="63" cy="47" r="3.5" fill="#3fb950" class="pulse-dot"/>
+    <text x="76" y="51" class="pill">OPEN TO AI/ML · GENAI · MLOPS ROLES</text>
+
+    <!-- Main headline -->
+    <text x="46" y="114" class="name">Rajesh Dinda</text>
+    <rect x="46" y="128" width="132" height="3.5" rx="2" fill="url(#accentBar)"/>
+
+    <!-- Subtitle -->
+    <text x="46" y="162" class="role">AI/ML Engineer building production-constrained agents,</text>
+    <text x="46" y="184" class="role">quantized LLM firewalls, and first-principles neural nets.</text>
+
+    <!-- Bottom metadata line -->
+    <text x="46" y="219" class="mono">KOLKATA, IN  //  @RAJESH-007-DL  //  REMOTE &amp; RELOCATION</text>
+
+    <!-- Top accent shimmer bar -->
+    <rect x="0" y="0" width="900" height="3" fill="url(#accentBar)"/>
+  </g>
+
+  <!-- Crisp border -->
+  <rect x="1" y="1" width="898" height="248" rx="16" fill="none" stroke="url(#edgeGrad)" stroke-width="1.2"/>
+</svg>
