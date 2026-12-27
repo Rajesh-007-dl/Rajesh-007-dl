@@ -165,6 +165,5 @@
 
 <br/><br/>
 
-<a href="https://www.linkedin.com/in/rajesh-dinda/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-161B22?style=flat-square&logo=linkedin&logoColor=58A6FF&labelColor=0D1117" height="28" alt="Connect on LinkedIn"/></a>&nbsp;&nbsp;<a href="mailto:rajeshdinda9434@gmail.com"><img src="https://img.shields.io/badge/Send_an_Email-161B22?style=flat-square&logo=gmail&logoColor=EA4335&labelColor=0D1117" height="28" alt="Send Email"/></a>&nbsp;&nbsp;<img src="https://komarev.com/ghpvc/?username=Rajesh-007-dl&style=flat-square&color=161B22&labelColor=0D1117&label=VIEWS" height="28" alt="Profile Views"/>
-
+<a href="https://www.linkedin.com/in/rajesh-dinda/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-161B22?style=flat-square&logo=linkedin&logoColor=58A6FF&labelColor=0D1117" height="28" alt="Connect on LinkedIn"/></a>&nbsp;&nbsp;<a href="mailto:rajeshdinda9434@gmail.com"><img src="https://img.shields.io/badge/Send_an_Email-161B22?style=flat-square&logo=gmail&logoColor=EA4335&labelColor=0D1117" height="28" alt="Send Email"/>
 </div>
