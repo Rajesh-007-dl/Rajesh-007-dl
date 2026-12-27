@@ -22,7 +22,6 @@
 <div align="center">
   <img src="./assets/pipeline.svg" width="100%" alt="Engineering pipeline: First Principles to Cloud MLOps"/>
 </div>
-
 <br/>
 
 ## ⚡ Featured Systems
