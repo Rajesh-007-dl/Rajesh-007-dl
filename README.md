@@ -18,7 +18,6 @@
 <br/><br/>
 
 <!-- 4-CARD KPI PROOF STRIP -->
-<img src="./assets/metrics.svg" width="100%" alt="Key engineering metrics"/>
 
 </div>
 
