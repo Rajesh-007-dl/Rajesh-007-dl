@@ -18,9 +18,7 @@
 <br/><br/>
 
 <!-- 4-CARD KPI PROOF STRIP -->
-
 </div>
-
 <br/>
 
 <!-- ENGINEERING PIPELINE VISUAL -->
